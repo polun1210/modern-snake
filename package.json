@@ -1,0 +1,23 @@
+{
+  "name": "modern-snake",
+  "version": "1.0.0",
+  "description": "Modern Snake — a neon arcade re-imagining of the classic Snake game.",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "test": "node --test \"tests/**/*.test.js\"",
+    "test:watch": "node --test --watch tests/",
+    "qa:screenshot": "node scripts/qa.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "snake",
+    "game",
+    "canvas",
+    "arcade"
+  ],
+  "license": "MIT"
+}

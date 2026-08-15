@@ -1,0 +1,4 @@
+node_modules/
+.qa-profile/
+*.log
+.DS_Store
